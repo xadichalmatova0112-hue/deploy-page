@@ -1,0 +1,68 @@
+{
+    "pizzas": [
+        {
+            "id": "1",
+            "name": "Italian",
+            "category": "Meat",
+            "price": 8.35,
+            "definition": "Filling: onion, potato, tomato, mushrooms, cheese, olives, meat...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfDwW00LmMlBRsXFMfhm1Do1XhoxkVdgH_rBmY1bRe4Q&s=10"
+        },
+        {
+            "id": "2",
+            "name": "Venecia",
+            "category": "Meat",
+            "price": 7.35,
+            "definition": "Filling: chicken fillet, mozzarella, bell pepper, cherry tomatoes, oregano...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSseBHLxddM348LL1DtQzRlva91fYo5AEQ7ZyT08nfN9w&s=10"
+        },
+        {
+            "id": "3",
+            "name": "Meat",
+            "category": "Meat",
+            "price": 9.35,
+            "definition": "Filling: beef, pepperoni, smoked sausage, bacon, mozzarella, BBQ sauce...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA3wCsRNi-2eVxJWzuw1eQZiNHD6hM35_J6Yvg1PJFvA&s=10"
+        },
+        {
+            "id": "4",
+            "name": "Cheese",
+            "category": "Vegetarian",
+            "price": 8.35,
+            "definition": "Filling: mozzarella, parmesan, cheddar, dorblu, creamy garlic sauce...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI1qUP8N5g4uhBqBhVuv9yWrtZgYTjke8aXYCRx2yKdA&s=10"
+        },
+        {
+            "id": "5",
+            "name": "Argentina",
+            "category": "Meat",
+            "price": 7.35,
+            "definition": "Filling: spicy beef, jalapeno, red onion, sweet corn, cheese, tomato sauce...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQk-FCsUIs8hkEPTNOt1FjLle1QZgNvrOl24ddv7FHV5Q&s=10"
+        },
+        {
+            "id": "6",
+            "name": "Gribnaya",
+            "category": "Mushroom",
+            "price": 6.35,
+            "definition": "Filling: champignons, forest mushrooms, mozzarella, caramelized onion, herbs...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPHWvZXJZIOMg6oQ3mG98WP1Z8iwR8Ub9lHj8GwOkMrQ&s=10"
+        },
+        {
+            "id": "7",
+            "name": "Tomato",
+            "category": "Vegetarian",
+            "price": 7.35,
+            "definition": "Filling: fresh tomatoes, sun-dried tomatoes, basil, mozzarella, olive oil...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTb8S4gT3C8gc1t49iUeUfh3S0nqGXSWkDNCgdp8ynbfw&s=10"
+        },
+        {
+            "id": "8",
+            "name": "Italian x2",
+            "category": "Sea products",
+            "price": 8.35,
+            "definition": "Filling: shrimps, calamari, mussels, olives, lemon zest, double mozzarella...",
+            "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4O87m6qacdihR81_xJJS7E5oqi0-2DFkoONOuzXvpWw&s=10"
+        }
+    ]
+}
